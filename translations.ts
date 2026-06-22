@@ -103,7 +103,7 @@ export const translations = {
       items: {
         guide: "👉 Invertir en Paraguay: lo que NADIE te dice (y no es el precio ni la ubicación)",
         boom: "Podcast #01: El boom inmobiliario en Asunción",
-        interview: "Entrevista con Melissa Rojas: Visión Internacional"
+        interview: "Entrevista: ¿Está Paraguay viviendo su mejor momento? La visión de dos inversores españoles"
       },
       comingSoon: "Próximamente",
       watchNow: "Ver Ahora",
@@ -300,7 +300,7 @@ export const translations = {
       items: {
         guide: "👉 Investing in Paraguay: what NO ONE tells you (and it's not the price or location)",
         boom: "Podcast #01: The Real Estate Boom in Asunción",
-        interview: "Interview with Melissa Rojas: Global Vision"
+        interview: "Interview: Is Paraguay experiencing its best moment? The vision of two Spanish investors"
       },
       comingSoon: "Coming Soon",
       watchNow: "Watch Now",

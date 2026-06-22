@@ -23,8 +23,9 @@ const MediaSection: React.FC = () => {
     {
       title: t('media.items.interview'),
       type: "YouTube",
-      thumbnail: "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&q=80&w=1000",
-      icon: <Youtube className="text-red-600" size={20} />
+      thumbnail: "https://img.youtube.com/vi/cOP9fmPddHs/maxresdefault.jpg",
+      icon: <Youtube className="text-red-600" size={20} />,
+      link: "https://youtu.be/cOP9fmPddHs?si=1a70HLe5X666U-4Y"
     }
   ];
 
